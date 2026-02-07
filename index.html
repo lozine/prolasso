@@ -1,0 +1,141 @@
+﻿<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<title>ProlassoTime</title>
+
+<style>
+body{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    height:100vh;
+    font-family:Arial,sans-serif;
+    background:#f0f0f0;
+    position:relative;
+    overflow:hidden;
+    transition:background-color .1s;
+}
+
+h1{margin-bottom:10px;}
+
+#playBtn{
+    font-size:24px;
+    padding:15px 30px;
+    margin-bottom:30px;
+    position:relative;
+    z-index:150;
+}
+
+#counter{font-size:80px;font-weight:bold;margin-bottom:40px;}
+
+#pointingMeme{
+    display:none;
+    position:absolute;
+    bottom:0;
+    left:50%;
+    transform:translateX(-50%);
+    width:780px;
+    pointer-events:none;
+    z-index:50;
+}
+
+#eOverlay{
+    position:absolute;
+    top:50px;
+    left:50px;
+    right:50px;
+    bottom:50px;
+    background:center/contain no-repeat;
+    opacity:0;
+    pointer-events:none;
+    z-index:200;
+    transition:opacity 3s linear;
+}
+
+#villagerMurrone{
+    display:none;
+    position:absolute;
+    top:100px;
+    bottom:100px;
+    left:50%;
+    transform:translateX(-50%);
+    max-width:90%;
+    max-height:calc(100% - 200px);
+    z-index:300;
+    cursor:pointer;
+}
+
+#metalPipeBtn{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    width:100px;
+    cursor:pointer;
+    z-index:400;
+}
+
+#rickVideo{
+    display:none;
+    position:fixed;
+    inset:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    z-index:100;
+}
+
+#skipRick{
+    display:none;
+    position:fixed;
+    top:20px;
+    right:20px;
+    padding:10px 20px;
+    font-size:16px;
+    z-index:200;
+    cursor:pointer;
+}
+
+#idleOverlay{
+    position:fixed;
+    top:50px;
+    bottom:50px;
+    left:50px;
+    right:50px;
+    background:center/contain no-repeat;
+    opacity:0;
+    pointer-events:none;
+    z-index:180;
+    transition:opacity 3s linear;
+}
+</style>
+</head>
+
+<body>
+
+<h1>ProlassoTime</h1>
+<button id="playBtn">▶ Play</button>
+<div id="counter">0</div>
+
+<img id="pointingMeme" src="pointing.png">
+<div id="eOverlay"></div>
+<img id="villagerMurrone" src="VillagerMurrone.png">
+<img id="metalPipeBtn" src="MetalPipe.png">
+
+<video id="rickVideo" src="RickRoll.mp4" playsinline></video>
+<button id="skipRick">SKIP</button>
+
+<div id="idleOverlay"></div>
+
+<audio id="audio" src="Prolasso.mp3"></audio>
+<audio id="audio2" src="Prolasso2.mp3"></audio>
+<audio id="easterEgg" src="Fendin.mp3"></audio>
+<audio id="eSound" src="E.mp3"></audio>
+<audio id="villagerAudio" src="VillagerMurrone.mp3"></audio>
+<audio id="metalPipeAudio" src="MetalPipe.mp3"></audio>
+<audio id="vineBoom" src="VineBoom.mp3"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
