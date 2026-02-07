@@ -75,7 +75,7 @@ playBtn.addEventListener("click",()=>{
 
     let chance = Math.random();
 
-    if(chance < 0.01){
+    if(chance < 0.02){
         rickLock = true;
         rickVideo.currentTime = 0;
         rickVideo.muted = false;
@@ -198,3 +198,4 @@ function showIdleEaster(){
 });
 
 resetIdle();
+
