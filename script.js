@@ -1,4 +1,4 @@
-﻿const playBtn = document.getElementById("playBtn");
+const playBtn = document.getElementById("playBtn");
 const audio = document.getElementById("audio");
 const audio2 = document.getElementById("audio2");
 const easterEgg = document.getElementById("easterEgg");
@@ -198,5 +198,3 @@ function showIdleEaster(){
 });
 
 resetIdle();
-
-
